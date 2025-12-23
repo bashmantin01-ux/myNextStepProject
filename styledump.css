@@ -1,0 +1,163 @@
+   /* Mobile-first  
+    .main-content {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .content-block {
+        background: #ddd;
+        padding: 20px;
+        text-align: center;
+    }
+    */
+
+    /* Tablet 
+    @media (min-width: 768px) {
+        .main-content {
+            flex-direction: row;
+        }
+    }*/
+
+    /* Laptop
+    @media (min-width: 1024px) {
+        .content-block {
+            flex: 1;
+            margin: 10px;
+        }
+    }
+
+Exercise 1: Responsive Navigation
+
+   /* Reset default browser styles 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navigation container 
+.navbar {
+    background-color: #333;
+}
+
+/* Navigation list 
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    justify-content: space-around;
+    flex-direction: column; /* Mobile: stack vertically 
+}
+
+/* Navigation links 
+.nav-list a {
+    display: block;
+    padding: 15px;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+
+/* Hover effect 
+.nav-list a:hover {
+    background-color: #555;
+}
+
+/* Desktop view 
+@media (min-width: 768px) {
+    .nav-list {
+        flex-direction: row; /* Desktop: horizontal layout 
+        justify-content: center;
+    }
+
+    .nav-list a {
+        padding: 15px 25px;
+    }
+} -->
+ 
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Grid container */
+.product-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Mobile: 1 column */
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Product card */
+.product {
+    background-color: #f4f4f4;
+    padding: 40px;
+    text-align: center;
+    font-weight: bold;
+    border: 1px solid #ddd;
+}
+
+/* Tablet: 2 columns */
+@media (min-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop: 3 columns */
+@media (min-width: 1024px) {
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Grid container */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Mobile: 1 column */
+    gap: 10px;
+    padding: 10px;
+}
+
+/* Grid items (simple styling just to see them) */
+.item {
+    background-color: lightgray;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Tablet: 2 columns */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop: 3 columns */
+@media (min-width: 1025px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+/* Mobile: hide sidebar */
+.sidebar {
+    display: none;
+}
+
+/* Desktop: show sidebar */
+@media (min-width: 1024px) {
+    .sidebar {
+        display: block;
+    }
+}
